@@ -1,5 +1,7 @@
 # AI-Powered Index Generator
 
+[![CI](https://github.com/shaurya-8055/Index-Generator/actions/workflows/ci.yml/badge.svg)](https://github.com/shaurya-8055/Index-Generator/actions/workflows/ci.yml)
+
 Automatically generate a book-style index (topics with page references) from
 uploaded documents (PDF, DOCX, TXT, Markdown). Built with **LangGraph** for
 workflow orchestration and **LangChain** for LLM integration, a **FastAPI**
